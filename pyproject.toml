@@ -1,0 +1,23 @@
+[project]
+name = "llm-from-scratch-lab"
+version = "0.1.0"
+description = "Hands-on deep learning and LLM fundamentals implemented from scratch in Python and PyTorch."
+readme = "README.md"
+authors = [
+    { name = "JuyeWei", email = "weijuye068@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib",
+    "numpy",
+    "torch",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
